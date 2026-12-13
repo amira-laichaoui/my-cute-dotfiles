@@ -1,24 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=500&lines=my+cute+dotfiles;%E2%9C%A6+my+cute+dotfiles+%E2%9C%A6)](https://git.io/typing-svg)
-
-```text
-        .  *  .        ✦        .  *  .
-     *    .-"-.    *       *    .-"-.    *
-   .    .'  @  '.    .   .    .'  @  '.    .
-       /   ( )   \           /   ( )   \
-      ;  (  @  )  ;    ✧    ;  (  @  )  ;
-       \   '_'   /           \   '_'   /
-   .    '.     .'    .   .    '.     .'    .
-     *    `---`    *       *    `---`    *
-        '  *  '        ✦        '  *  '
-```
-
-*"There was a phone call for you."*
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=450&lines=my+cute+dotfiles)](https://git.io/typing-svg)
 
 </div>
-
----
 
 ### 1. Install Packages (Ubuntu & Kali)
 ```bash
@@ -50,11 +34,3 @@ source ~/.zshrc
 ### 3. Terminal Appearance
 - **Ubuntu (Ptyxis):** Open **Preferences**, select **Catppuccin Mocha**, and set font to **JetBrains Mono**.
 - **Kali (QTerminal):** Open **File -> Preferences**, set font to **JetBrains Mono**, set background to `#1e1e2e`, and adjust transparency to ~15-20%.
-
-<div align="center">
-
-```text
-.  *  ✦  .  *  ✧  .  *  ✦  .  *  ✧  .  *  ✦  .
-```
-
-</div>
