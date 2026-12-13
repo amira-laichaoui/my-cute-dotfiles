@@ -1,13 +1,15 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=450&lines=my+cute+dotfiles)](https://git.io/typing-svg)
+<img src="spiral.svg" width="360" alt="spinning purple and pink spiral with stars" />
+
+[[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=CBA6F7&center=true&zCenter=true&width=450&lines=my+cute+dotfiles)](https://git.io/typing-svg)
 
 </div>
 
 ### 1. Install Packages (Ubuntu & Kali)
 ```bash
 sudo apt update && sudo apt install -y cowsay fortune-mod lolcat fonts-jetbrains-mono fonts-firacode curl
-curl -sS [https://starship.rs/install.sh](https://starship.rs/install.sh) | sh -s -- -y
+curl -sS https://starship.rs/install.sh | sh -s -- -y
 ```
 
 ### 2. Apply Configs
@@ -32,5 +34,5 @@ source ~/.zshrc
 ```
 
 ### 3. Terminal Appearance
-- **Ubuntu (Ptyxis):** Open **Preferences**, select **Catppuccin Mocha**, and set font to **JetBrains Mono**.
+- **Ubuntu (Ptyxis):** Open **Preferences**, select **Catppuccin Mocha**, and set font to **JetBrains Mono#*.
 - **Kali (QTerminal):** Open **File -> Preferences**, set font to **JetBrains Mono**, set background to `#1e1e2e`, and adjust transparency to ~15-20%.
